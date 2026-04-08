@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Уютная кухня</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Уютная кухня — перейти в начало страницы">
+        <span class="logo__icon">
+          <img src="images/logo.png" alt="logo">
+        </span>
+        <span class="logo__text">
+          <span class="logo__main">Уютная</span>
+          <span class="logo__accent">кухня</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#menu-placeholder" class="nav__link">Меню</a>
+        <a href="#booking" class="nav__link nav__link--accent">К бронированию</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__image-wrap">
+          <img
+            class="hero__image"
+            src="images/heroImg.png"
+            alt="Интерьер кафе Уютная кухня"
+          />
+        </div>
+
+        <div class="hero__content">
+          <h1 class="hero__title">Домашняя кухня в центре города</h1>
+          <p class="hero__text">
+            Бронируйте стол онлайн — мы подготовим всё к вашему приходу.
+          </p>
+          <a href="#booking" class="btn btn--accent">Забронировать стол</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-line">
+      <div class="container">
+        <div class="cta-line__text">
+          <span tabindex="0">Нравится атмосфера?</span>
+          <a href="#booking" class="cta-line__link">перейти к форме бронирования</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="gallery-title">Галерея</h2>
+
+        <div class="slider" aria-label="Галерея фотографий кафе">
+          <button class="slider__arrow slider__arrow--left" id="prevBtn" type="button" aria-label="Предыдущий слайд">‹</button>
+
+          <div class="slider__viewport" id="sliderViewport">
+            <div class="slider__track" id="sliderTrack">
+              <div class="slider__slide">
+                <img class="slider__img" src="images/c1.png" alt="Блюдо из меню, фото 1" />
+              </div>
+              <div class="slider__slide">
+                <img class="slider__img" src="images/c2.png" alt="Напиток навынос, фото 2" />
+              </div>
+              <div class="slider__slide">
+                <img class="slider__img" src="images/c3.png" alt="Десерт и ингредиенты, фото 3" />
+              </div>
+              <div class="slider__slide">
+                <img class="slider__img" src="images/c4.png" alt="Интерьер кафе, фото 4" />
+              </div>
+              <div class="slider__slide">
+                <img class="slider__img" src="images/c5.png" alt="Сервировка стола, фото 5" />
+              </div>
+              <div class="slider__slide">
+                <img class="slider__img" src="images/c6.png" alt="Еда и напитки, фото 6" />
+              </div>
+              <div class="slider__slide">
+                <img class="slider__img" src="images/c7.png" alt="Кофе, фото 7" />
+              </div>
+              <div class="slider__slide">
+                <img class="slider__img" src="images/c8.png" alt="Десерт, фото 8" />
+              </div>
+              <div class="slider__slide">
+                <img class="slider__img" src="images/c9.png" alt="Интерьер кафе, фото 9" />
+              </div>
+            </div>
+          </div>
+
+          <button class="slider__arrow slider__arrow--right" id="nextBtn" type="button" aria-label="Следующий слайд">›</button>
+
+          <div class="slider__dots" id="sliderDots" aria-label="Индикаторы слайдов"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 class="section-title" id="faq-title">Частые вопросы</h2>
+
+        <div class="faq">
+          <article class="faq__item is-open">
+            <button
+              class="faq__question"
+              type="button"
+              aria-expanded="true"
+              aria-controls="faq-1"
+              id="faq-btn-1"
+            >
+              <span>Часы работы</span>
+              <span class="faq__icon" aria-hidden="true">-</span>
+            </button>
+
+            <div class="faq__answer-wrap" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq__answer">
+                <div class="faq__answer-inner">
+                  Пн–Чт 10:00–22:00 · Пт–Сб 10:00–23:00 · Вс 11:00–21:00
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq__item is-open">
+            <button
+              class="faq__question"
+              type="button"
+              aria-expanded="true"
+              aria-controls="faq-2"
+              id="faq-btn-2"
+            >
+              <span>Как добраться</span>
+              <span class="faq__icon" aria-hidden="true">-</span>
+            </button>
+
+            <div class="faq__answer-wrap" id="faq-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq__answer">
+                <div class="faq__answer-inner">
+                  м. Тверская, 5 минут пешком. Вход со двора, домофон 42.
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq__item is-open">
+            <button
+              class="faq__question"
+              type="button"
+              aria-expanded="true"
+              aria-controls="faq-3"
+              id="faq-btn-3"
+            >
+              <span>Детям и особые пожелания</span>
+              <span class="faq__icon" aria-hidden="true">-</span>
+            </button>
+
+            <div class="faq__answer-wrap" id="faq-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq__answer">
+                <div class="faq__answer-inner">
+                  Детское меню и стульчики. Сообщите об аллергиях в форме бронирования.
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking" aria-labelledby="booking-title">
+      <div class="container">
+        <div class="booking__box">
+          <h2 class="section-title booking__title" id="booking-title">Бронирование стола</h2>
+          <p class="booking__text">Заполните поля — перезвоним для подтверждения.</p>
+
+          <form class="form" id="bookingForm" novalidate>
+            <div class="form__group">
+              <label for="firstName">Имя</label>
+              <input type="text" id="firstName" name="firstName" required />
+              <div class="form__error" id="firstNameError"></div>
+            </div>
+
+            <div class="form__group">
+              <label for="lastName">Фамилия</label>
+              <input type="text" id="lastName" name="lastName" required />
+              <div class="form__error" id="lastNameError"></div>
+            </div>
+
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+              <div class="form__error" id="emailError"></div>
+            </div>
+
+            <div class="form__group">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" required />
+              <div class="form__error" id="phoneError"></div>
+            </div>
+
+            <div class="form__actions">
+              <button class="btn btn--olive" type="submit">Отправить</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <div class="modal" id="successModal" aria-hidden="true">
+    <div class="modal__overlay" id="modalOverlay"></div>
+
+    <div
+      class="modal__dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      aria-describedby="modalText"
+    >
+      <h2 class="modal__title" id="modalTitle">Заявка отправлена</h2>
+      <p class="modal__text" id="modalText">
+        Спасибо! Мы получили вашу заявку и скоро свяжемся с вами для подтверждения брони.
+      </p>
+      <button class="btn btn--olive" id="closeModalBtn" type="button">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
